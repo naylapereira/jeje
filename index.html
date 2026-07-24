@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+
+    <meta
+      name="description"
+      content="Un pedido especial para la tía Eve"
+    />
+
+    <title>La tía Evelyn es la mejor :D</title>
+
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+
+  <body>
+    <main class="app">
+      <div class="decoracion decoracion-uno">💗</div>
+      <div class="decoracion decoracion-dos">✨</div>
+      <div class="decoracion decoracion-tres">🌸</div>
+
+      <!-- PANTALLA INICIAL -->
+      <section id="pantalla-inicial" class="pantalla">
+        <div class="tarjeta">
+          <p class="emoji-principal">👋🏻</p>
+
+          <h1>Hola Eve</h1>
+
+          <p class="texto-principal">
+            ¿Le queres hacer un favorcito a Nay?
+          </p>
+
+          <div class="opciones">
+            <button
+              class="boton boton-principal"
+              type="button"
+              data-destino="pantalla-2"
+            >
+              Sí
+            </button>
+
+            <button
+              id="boton-no-inicial"
+              class="boton boton-secundario"
+              type="button"
+            >
+              No
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONFIRMACIÓN NEGATIVA -->
+      <section id="pantalla-negativa" class="pantalla hidden">
+        <div class="tarjeta">
+          <p class="emoji-principal">🥺</p>
+
+          <h2>¿Estás segura?</h2>
+
+          <div class="opciones">
+            <button
+              class="boton boton-principal volver-inicio"
+              type="button"
+            >
+              No, me arrepentí
+            </button>
+
+            <button
+              class="boton boton-secundario volver-inicio"
+              type="button"
+            >
+              Sí, pero te lo hago igual
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- PANTALLA 2 -->
+      <section id="pantalla-2" class="pantalla hidden">
+        <div class="tarjeta">
+
+              <button 
+                class="boton-volver" 
+                data-volver="pantalla-inicial"
+                type="button"
+              >
+                <span class="flecha-volver">←</span>
+                <span>Volver</span>
+              </button>
+
+          <p class="etiqueta">:)</p>
+
+          <h2>Antes de todo necesitás una introducción:</h2>
+
+          <p class="pregunta">
+            ¿Vos sabías que a Nay le encanta el Rubius?
+          </p>
+
+          <div class="opciones">
+            <button
+              class="boton opcion-pregunta-1"
+              type="button"
+              data-respuesta="1"
+            >
+              Sí, sabía
+            </button>
+
+            <button
+              class="boton opcion-pregunta-1"
+              type="button"
+              data-respuesta="2"
+            >
+              No tenía idea
+            </button>
+
+            <button
+              class="boton opcion-pregunta-1"
+              type="button"
+              data-respuesta="3"
+            >
+              La verdad no sé quién carajo es el Rubius, soy una vieja
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- PANTALLA 3 -->
+      <section id="pantalla-3" class="pantalla hidden">
+        <div class="tarjeta tarjeta-larga">
+
+            <button 
+              class="boton-volver" 
+              data-volver="pantalla-2"
+              type="button"
+            >
+              <span class="flecha-volver">←</span>
+              <span>Volver</span>
+            </button>
+
+          <div class="reaccion">
+            <p class="reaccion-titulo"></p>
+
+            <p id="reaccion-1" class="reaccion-texto"></p>
+          </div>
+
+          <div class="separador"></div>
+
+          <p class="pregunta">
+            ¿Sabías que va a venir a Argentina en diciembre? (La ultima vez que vino fue hace 10 años :o)
+          </p>
+
+          <div class="opciones">
+            <button
+              class="boton opcion-pregunta-2"
+              type="button"
+              data-respuesta="1"
+            >
+              Sí, estaba informada
+            </button>
+
+            <button
+              class="boton opcion-pregunta-2"
+              type="button"
+              data-respuesta="2"
+            >
+              No, no sabía, qué bien por él
+            </button>
+
+            <button
+              class="boton opcion-pregunta-2"
+              type="button"
+              data-respuesta="3"
+            >
+              Ya te dije que no sabía quién poronga era
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- PANTALLA 4 -->
+      <section id="pantalla-4" class="pantalla hidden">
+        <div class="tarjeta tarjeta-larga">
+
+            <button 
+              class="boton-volver" 
+              data-volver="pantalla-3"
+              type="button"
+            >
+              <span class="flecha-volver">←</span>
+              <span>Volver</span>
+            </button>
+
+          <div class="reaccion">
+            <p class="reaccion-titulo"></p>
+
+            <p id="reaccion-2" class="reaccion-texto"></p>
+          </div>
+
+          <div class="separador"></div>
+
+          <p class="texto-pedido">
+            Bueno, como sabrás, Nay no tiene trabajo pero tiene muchas
+            ganas de ir a ver al Rubius.
+          </p>
+
+          <p class="pregunta pedido-destacado">
+            ¿Vos le podrás prestar cash para que se compre entradas?
+            <span>
+              (Si es que lo logra, porque seguro se agotan en dos
+              segundos).
+            </span>
+          </p>
+
+          <div class="opciones">
+            <button
+              class="boton opcion-final"
+              type="button"
+              data-respuesta="1"
+            >
+              No, la verdad no me lo puedo permitir
+            </button>
+
+            <button
+              class="boton opcion-final"
+              type="button"
+              data-respuesta="2"
+            >
+              Sí, ¿cuánto cuestan?
+            </button>
+
+            <button
+              class="boton opcion-final"
+              type="button"
+              data-respuesta="3"
+            >
+              NO, podría pero no tengo ganas
+            </button>
+
+            <button
+              class="boton opcion-final"
+              type="button"
+              data-respuesta="4"
+            >
+              Sí, hincha pelotas, decime cuánto necesitas
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- PANTALLA 5 -->
+      <section id="pantalla-5" class="pantalla hidden">
+        <div class="tarjeta tarjeta-final">
+          
+            <button 
+              class="boton-volver" 
+              data-volver="pantalla-4"
+              type="button"
+            >
+              <span class="flecha-volver">←</span>
+              <span>Volver</span>
+            </button>
+
+          <p class="emoji-principal">💗</p>
+
+          <p id="mensaje-final" class="mensaje-final"></p>
+
+          <p class="firma">Con cariño, Nay ✨</p>
+
+          <button id="boton-reiniciar" class="boton boton-reiniciar" type="button">
+            Volver a empezar
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <script src="./js/script.js"></script>
+  </body>
+</html>
